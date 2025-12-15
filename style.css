@@ -1,0 +1,16 @@
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+}
+
+footer a {
+  text-decoration: none;
+}
